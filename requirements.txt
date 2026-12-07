@@ -1,0 +1,7 @@
+﻿pyspark>=4.0,<4.3
+pandas>=2.2
+openpyxl>=3.1
+numpy>=1.26
+streamlit>=1.40
+jupyterlab>=4.2
+pyarrow>=15.0

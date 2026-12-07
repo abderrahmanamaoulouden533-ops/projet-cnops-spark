@@ -1,0 +1,19 @@
+﻿# Environnement virtuel Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Binaires Windows (Hadoop)
+hadoop/bin/winutils.exe
+hadoop/bin/hadoop.dll
+
+# Dossier temporaire de Spark
+data/stream_output/
+data/checkpoints/
+
+# IDE
+.vscode/
+.idea/
